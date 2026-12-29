@@ -4,17 +4,17 @@
   <a href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://kriostech.com.br/">Krios Tech</a>
 </p>
 
-**Sou Jonathan Dantas, de São Paulo.** Vim das vendas internacionais e fundei a [Krios Tech](https://kriostech.com.br/). Gosto de começar com uma pergunta bem simples. **Quem vai ganhar tempo, aprender algo ou trabalhar melhor com o que estou construindo?**
+**Sou Jonathan Dantas, fundador da [Krios Tech](https://kriostech.com.br/) e desenvolvedor em São Paulo.** Em vendas internacionais, aprendi o que acontece quando uma negociação muda de mãos e ninguém sabe qual proposta vale. Hoje construo sistemas para resolver problemas como esse e compartilho ferramentas para quem está aprendendo a programar.
 
-Aqui compartilho código, documentação e pequenos desafios para quem está aprendendo comigo.
+### 🚀 Escolha sua missão
 
-### 🚀 Escolha por onde começar
-
-| Quero explorar | Projeto | Tecnologias |
+| Quero… | Projeto | Comece por aqui |
 | --- | --- | --- |
-| Aprender IA e biotecnologia com missões | [Bio-AI Quest 2027](https://github.com/Carmunra/bio-ai-quest-2027) | Electron · JavaScript |
-| Entender como funciona um CRM | [Renaissance CRM](https://github.com/Carmunra/CRM-V1) | .NET · PostgreSQL |
-| Ver como conectar pagamentos e aulas | [Talkê](https://github.com/Carmunra/Talk--V1) | React · TypeScript |
+| Estudar IA e biotecnologia | [Bio-AI Quest](https://github.com/Carmunra/bio-ai-quest-2027) | [Abrir os guias de estudo](https://github.com/Carmunra/bio-ai-quest-2027/blob/main/renderer/guides-data.js) |
+| Criar uma trilha para minha turma | [Roadmap Quest](https://github.com/Carmunra/roadmap-quest-template) | [Adaptar o currículo](https://github.com/Carmunra/roadmap-quest-template/blob/main/renderer/data.js) |
+| Avaliar uma API .NET | [Renaissance CRM](https://github.com/Carmunra/CRM-V1) | [Inspecionar testes](https://github.com/Carmunra/CRM-V1/tree/main/src/Renaissance.Api.Tests) |
+| Explorar uma aplicação React | [Talkê](https://github.com/Carmunra/Talk--V1) | [Conferir a estratégia de testes](https://github.com/Carmunra/Talk--V1#verificação) |
+| Praticar Python com um jogo | [GamePy](https://github.com/Carmunra/GamePy) | [Entender um teste de subtração](https://github.com/Carmunra/GamePy/blob/main/test_calcular.py) |
 
 <details>
 <summary><b>🇬🇧 Read in English</b></summary>
@@ -30,6 +30,17 @@ Explore [Renaissance CRM](https://github.com/Carmunra/CRM-V1) for my .NET work o
 <p align="center"><a href="#krios">🟢 Automatizar</a>　 ·　 <a href="#talke">🔵 Ensinar</a>　 ·　 <a href="#crm">🟠 Organizar</a>　 ·　 <a href="#dna">🟣 Experimentar</a></p>
 
 > 🤖 **Bit, seu copiloto**　Escolha uma estação. Se você só tem um minuto, vá direto ao [laboratório](#dna). Eu esqueci a senha de novo.
+
+<details>
+<summary>🏆 Inventário de conquistas · veja as evidências</summary>
+
+- **Professor de bolso** · [Modelo de estudos personalizável](https://github.com/Carmunra/roadmap-quest-template) com licença MIT declarada no README.
+- **Mestre dos números** · [Testes automáticos do GamePy](https://github.com/Carmunra/GamePy/actions/workflows/tests.yml) para conferir as quatro dificuldades.
+- **Guardião das propostas** · [Regras do CRM](https://github.com/Carmunra/CRM-V1#funcionalidades) para revisão de preços e aprovação gerencial.
+
+**Próxima missão** · Quero receber o relato de alguém que adaptou o Roadmap Quest para ensinar outra pessoa. [Conte qual tarefa funcionou e onde a turma travou](https://github.com/Carmunra/roadmap-quest-template/issues/new). Deixe nomes e dados pessoais de fora.
+
+</details>
 
 <a name="krios"></a>
 
@@ -137,6 +148,12 @@ Uma solução é passar de `AATTCGAA` para `AATTCGAC`. A troca final aumenta a c
 - **Interfaces**　[Front-end](https://github.com/Carmunra/Front-End) · [Estudo da interface da Netflix](https://github.com/Carmunra/clone-netflix)
 
 </details>
+
+### 📡 Atividade no GitHub
+
+[![Calendário de contribuições, maior sequência de dias e linguagens dos repositórios públicos](https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/activity.svg)](https://github.com/Carmunra/Carmunra/actions/workflows/activity.yml)
+
+Atualização semanal · [Como o painel é calculado](https://github.com/Carmunra/Carmunra/blob/main/scripts/activity.py) · [Pull requests em outros projetos](https://github.com/search?q=is%3Apr+author%3ACarmunra+-user%3ACarmunra&type=pullrequests)
 
 ### 🤝 Vamos construir juntos?
 
