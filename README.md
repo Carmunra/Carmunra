@@ -1,8 +1,10 @@
-<img src="https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/helix.svg" width="100%" alt="Jonathan Dantas • Software, negócios e biotecnologia • São Paulo, Brasil">
+<img src="https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/arcade.svg" width="100%" alt="Jonathan Dantas • Software, negócios e biotecnologia • São Paulo, Brasil">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://github.com/Carmunra?tab=stars">Favoritos</a>
 </p>
+
+> 🤖 **BOT**　Jonathan, o portal abriu de novo. Dessa vez, por favor, deixa o banco de produção aqui.
 
 Vim das vendas internacionais. Hoje escrevo software para resolver problemas que conheci negociando com clientes, como acompanhar uma proposta em dólar sem perder o histórico da conversa.
 
@@ -17,9 +19,15 @@ Explore [Renaissance CRM](https://github.com/Carmunra/CRM-V1) for my .NET work o
 
 </details>
 
-## Projetos em destaque
+## 🕹️ Escolha uma missão
 
-### [01　Renaissance CRM ↗](https://github.com/Carmunra/CRM-V1)
+[**01 · Negociar em USD**](#crm)　 /　 [**02 · Entrar na aula**](#talke)　 /　 [**03 · Decifrar o DNA**](#dna)
+
+
+
+<a name="crm"></a>
+
+### 💾 01 — Renaissance CRM\n\n[**Abrir repositório ↗**](https://github.com/Carmunra/CRM-V1)
 
 **Quando um cliente volta a negociar, como recuperar o contexto da última proposta?**
 
@@ -34,7 +42,9 @@ Comece pelo [funil de vendas](https://github.com/Carmunra/CRM-V1#funcionalidades
 
 </details>
 
-### [02　Talkê ↗](https://github.com/Carmunra/Talk--V1)
+<a name="talke"></a>
+
+### 🛰 02 — Talkê\n\n[**Abrir repositório ↗**](https://github.com/Carmunra/Talk--V1)
 
 **Como levar o aluno da assinatura até a sala de aula?**
 
@@ -49,11 +59,13 @@ O [guia do projeto](https://github.com/Carmunra/Talk--V1#readme) apresenta os se
 
 </details>
 
-## Laboratório　/　Python + biologia
+<a name="dna"></a>
+
+### 🧬 03 — Laboratório
 
 Meu próximo projeto de estudo é comparar sequências de DNA com Python. Um bom ponto de partida é calcular o **teor de GC**, a porcentagem de posições ocupadas pelas bases G ou C.
 
-**Desafio rápido**　Qual destas sequências tem o maior teor de GC?
+🤖 **BOT**　O portal exige uma senha de oito letras.　Qual destas sequências tem o maior teor de GC?
 
 <details>
 <summary> A　·　<code>ATGCAATT</code></summary>
@@ -64,7 +76,7 @@ Meu próximo projeto de estudo é comparar sequências de DNA com Python. Um bom
 <details>
 <summary> B　·　<code>GCTACGGC</code></summary>
 
-**Acertou! 75%** — 6 de 8 bases são G ou C. Veja como conferir em Python.
+**🔓 Portal aberto! 75%** — 6 de 8 bases são G ou C. Veja como conferir em Python.
 
 ```python
 dna = "GCTACGGC"
@@ -77,6 +89,15 @@ print(f"{gc:.0%}")
 <summary> C　·　<code>AGCTAGCT</code></summary>
 
 **50%** — 4 de 8 bases são G ou C. Uma das outras sequências tem duas a mais.
+
+</details>
+
+<details>
+<summary>🚧 <code>sudo abrir-portal --producao</code>　•　Não clique</summary>
+
+**Acesso negado pelo robô.** Ele ainda se lembra da última vez.
+
+Você desbloqueou uma passagem para [meus primeiros jogos em JavaScript](https://github.com/Carmunra/js_basic_games). 🎮
 
 </details>
 
