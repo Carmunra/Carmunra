@@ -4,11 +4,9 @@
   <a href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://github.com/Carmunra?tab=stars">Favoritos</a>
 </p>
 
-> 🤖 **BOT**　Jonathan, o portal abriu de novo. Dessa vez, por favor, deixa o banco de produção aqui.
+**Sou Jonathan Dantas, de São Paulo.** Vim das vendas internacionais e fundei a [Krios Tech](https://kriostech.com.br/). Gosto de começar com uma pergunta bem simples. **Quem vai ganhar tempo, aprender algo ou trabalhar melhor com o que estou construindo?**
 
-Vim das vendas internacionais. Hoje escrevo software para resolver problemas que conheci negociando com clientes, como acompanhar uma proposta em dólar sem perder o histórico da conversa.
-
-Na **Krios Tech**, trabalho com sistemas e automação. Em paralelo, estudo **IA e biotecnologia** e quero usar Python para explorar dados biológicos.
+Aqui compartilho código, documentação e pequenos desafios para quem está aprendendo comigo.
 
 <details>
 <summary><b>🇬🇧 Read in English</b></summary>
@@ -19,53 +17,62 @@ Explore [Renaissance CRM](https://github.com/Carmunra/CRM-V1) for my .NET work o
 
 </details>
 
-## 🕹️ Escolha uma missão
+<img width="100%" src="https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/world.svg" alt="Mapa com quatro estações. Krios Tech, Talkê, CRM e Bio Lab.">
 
-[**01 · Negociar em USD**](#crm)　 /　 [**02 · Entrar na aula**](#talke)　 /　 [**03 · Decifrar o DNA**](#dna)
+<p align="center"><a href="#krios">🟢 Automatizar</a>　 ·　 <a href="#talke">🔵 Ensinar</a>　 ·　 <a href="#crm">🟠 Organizar</a>　 ·　 <a href="#dna">🟣 Experimentar</a></p>
 
+> 🤖 **Bit, seu copiloto**　Escolha uma estação. Se você só tem um minuto, vá direto ao [laboratório](#dna). Eu esqueci a senha de novo.
 
+<a name="krios"></a>
 
-<a name="crm"></a>
+## 🟢 01　Krios Tech · Tempo para quem empreende
 
-### 💾 01 — Renaissance CRM\n\n[**Abrir repositório ↗**](https://github.com/Carmunra/CRM-V1)
+Uma pequena empresa recebe pedidos pelo WhatsApp, copia os dados para uma planilha e depois digita tudo de novo no orçamento. É nesse tipo de rotina que trabalho com a **Krios Tech**, criando sites, sistemas e automações.
 
-**Quando um cliente volta a negociar, como recuperar o contexto da última proposta?**
-
-O CRM reúne clientes, oportunidades e propostas em USD para que a equipe acompanhe cada negociação até o resultado.
-
-`C#`　`ASP.NET Core`　`PostgreSQL`　`Docker`
+[Conheça a Krios Tech ↗](https://kriostech.com.br/)
 
 <details>
-<summary>Explorar o fluxo comercial e os testes</summary>
+<summary>🎁 Missão grátis · Descubra onde sua equipe perde tempo</summary>
 
-Comece pelo [funil de vendas](https://github.com/Carmunra/CRM-V1#funcionalidades). Para experimentar o projeto, veja como [rodar localmente](https://github.com/Carmunra/CRM-V1#execução-local) e [executar os testes](https://github.com/Carmunra/CRM-V1#compilar-e-testar).
+Escolha uma tarefa repetitiva e cronometre três execuções. Calcule a média em minutos e multiplique pela quantidade de vezes que ela ocorre na semana.
+
+**Exemplo**　4 minutos × 15 pedidos × 5 dias = **5 horas por semana** digitando dados. Esse é o tempo gasto hoje. Para medir a economia real, repita a conta depois da mudança, incluindo o tempo de revisão.
+
+Antes de escrever código, tente eliminar um campo duplicado. Às vezes, a melhor automação é uma etapa a menos.
 
 </details>
 
 <a name="talke"></a>
 
-### 🛰 02 — Talkê\n\n[**Abrir repositório ↗**](https://github.com/Carmunra/Talk--V1)
+## 🔵 02　Talkê · Educação
 
-**Como levar o aluno da assinatura até a sala de aula?**
+Um aluno deveria poder abrir a aula sem procurar um link no histórico de mensagens. No Talkê, cada aula de inglês tem sua própria sala no Google Meet. O projeto conecta a assinatura mensal ao encontro com o professor.
 
-A plataforma de aulas de inglês conecta planos mensais pelo Asaas a aulas com links individuais do Google Meet.
+[Explorar o código](https://github.com/Carmunra/Talk--V1) · [Ver o que falta para lançar](https://github.com/Carmunra/Talk--V1/blob/HEAD/docs/PREPARACAO_LANCAMENTO_2026_11_11.md)
 
 `TypeScript`　`React`　`Express`　`Firebase Admin`
 
-<details>
-<summary>Explorar as integrações e a preparação para o lançamento</summary>
+<a name="crm"></a>
 
-O [guia do projeto](https://github.com/Carmunra/Talk--V1#readme) apresenta os serviços integrados. O [plano de lançamento](https://github.com/Carmunra/Talk--V1/blob/HEAD/docs/PREPARACAO_LANCAMENTO_2026_11_11.md) detalha o que ainda precisa ser validado antes da abertura.
+## 🟠 03　Renaissance CRM · Trabalho em equipe
 
-</details>
+Imagine explicar o mesmo pedido a três atendentes. Para que outra pessoa possa continuar a conversa de onde ela parou, o CRM reúne o cliente, as oportunidades e as propostas em dólar em um só lugar.
+
+Quem está aprendendo desenvolvimento pode acompanhar uma regra de negócio desde o [funil de vendas](https://github.com/Carmunra/CRM-V1#funcionalidades) até os [testes](https://github.com/Carmunra/CRM-V1#compilar-e-testar).
+
+[Rodar o CRM no seu computador ↗](https://github.com/Carmunra/CRM-V1#execução-local)
+
+`C#`　`ASP.NET Core`　`PostgreSQL`　`Docker`
 
 <a name="dna"></a>
 
-### 🧬 03 — Laboratório
+## 🟣 04　Bio Lab · Ciência para curiosos
 
-Meu próximo projeto de estudo é comparar sequências de DNA com Python. Um bom ponto de partida é calcular o **teor de GC**, a porcentagem de posições ocupadas pelas bases G ou C.
+Estou estudando IA e biotecnologia. Esta é minha primeira miniaula aqui. Você só precisa saber contar para jogar.
 
-🤖 **BOT**　O portal exige uma senha de oito letras.　Qual destas sequências tem o maior teor de GC?
+**Objetivo**　Conte quantas letras G e C aparecem em cada sequência. Divida pelo total de letras para descobrir o teor de GC.
+
+🤖 **Bit**　O portal exige uma senha de oito letras.　Qual destas sequências tem o maior teor de GC?
 
 <details>
 <summary> A　·　<code>ATGCAATT</code></summary>
@@ -95,9 +102,18 @@ print(f"{gc:.0%}")
 <details>
 <summary>🚧 <code>sudo abrir-portal --producao</code>　•　Não clique</summary>
 
-**Acesso negado pelo robô.** Ele ainda se lembra da última vez.
+**Acesso negado pelo Bit.** Ele ainda se lembra da última vez.
 
 Você desbloqueou uma passagem para [meus primeiros jogos em JavaScript](https://github.com/Carmunra/js_basic_games). 🎮
+
+</details>
+
+<details>
+<summary>⭐ Fase bônus · Crie um desafio para outra pessoa</summary>
+
+Escreva uma sequência de oito letras usando A, T, G e C, com **25% de GC**. Depois tente trocar uma única letra para chegar a **37,5%**.
+
+Uma solução é passar de `AATTCGAA` para `AATTCGAC`. A troca final aumenta a contagem de 2 para 3 em 8. Agora invente outra e desafie alguém a conferir.
 
 </details>
 
