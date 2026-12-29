@@ -1,35 +1,85 @@
-### Hey Dev! I'm Jonathan 👋
+<img src="https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/helix.svg" width="100%" alt="Jonathan Dantas • Software, negócios e biotecnologia • São Paulo, Brasil">
 
-<p>
-<!-- <img align='right' src="https://raw.githubusercontent.com/Elyabe/elyabe/master/images/portal-3.gif" width='200'>-->
- <img align='right' src="https://raw.githubusercontent.com/Elyabe/Elyabe/master/images/rick-dancing.gif" width='200'> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://github.com/Carmunra?tab=stars">Favoritos</a>
 </p>
 
- <div>
-🔭 I am currently working in sales <br>
-🌱 I'm learning JavaScript <br>
-⚡ About me: I am currently in career transition <br> <br>
- <!--
- <p align="justify">
-My name is Lorison Gilles🚀, from Brazil (🇧🇷). I work with front-end/full-stack development since 2019 working with frela and personal projects, I am currently a Full Developer. in the advertising and marketing sector in systems development and technology implementation at The Brooklyn Brothers 💻🖥🖱 💡, with this new challenge I seek to always develop and learn, making the most of the knowledge of my mentors 🏪🏬. I'm passionate about development, the best web 🖥️💻 and mobile 📱 technologies and good coffee☕, so I created some projects as a front-end [repositories] (https://github.com/Gilles30?tab=repositories), learning to produce content to help other developers💬
+Vim das vendas internacionais. Hoje escrevo software para resolver problemas que conheci negociando com clientes, como acompanhar uma proposta em dólar sem perder o histórico da conversa.
 
-In my free time, I like to play (👾) (🎮), practice shotokan karate (☠️), practice jiu-jitsu (👻), watch movies (🎞️) and series (📺), touch the suspension and the powerful engine ( 🚗 💨 🚓), listening to music (🎵 🎻 🎧) enjoying with my family (👨‍👩‍👦), going to church (⛪), eating pizza (🍕) and eventually philosophizing with my wife about life 🏡 with a good wine (🍷). 
-</p> <br>
- -->
-<p>
- </div>
-  
+Na **Krios Tech**, trabalho com sistemas e automação. Em paralelo, estudo **IA e biotecnologia** e quero usar Python para explorar dados biológicos.
 
-<div align="center">
-  <a href="https://github.com/carmunra">
-  <img align='left'height="180em" src="https://github-readme-stats.vercel.app/api?username=carmunra&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img align='left'height="183em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carmunra&layout=compact&langs_count=7&theme=dark"/>
-</div>
+<details>
+<summary><b>🇬🇧 Read in English</b></summary>
 
+I’m Jonathan, a developer based in São Paulo, Brazil. My background in international sales shapes the software I build at Krios Tech. I care about what happens between the first conversation with a customer and a closed deal.
 
-  
-  
- <div> 
-  <a aling='down' href = "mailto:jonathan.oliveira.da@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a aling='down' href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>    
-</div>
+Explore [Renaissance CRM](https://github.com/Carmunra/CRM-V1) for my .NET work or [Talkê](https://github.com/Carmunra/Talk--V1) for TypeScript and service integrations. I’m also studying AI and biotechnology, starting with biological data analysis in Python.
+
+</details>
+
+## Projetos em destaque
+
+### [01　Renaissance CRM ↗](https://github.com/Carmunra/CRM-V1)
+
+**Quando um cliente volta a negociar, como recuperar o contexto da última proposta?**
+
+O CRM reúne clientes, oportunidades e propostas em USD para que a equipe acompanhe cada negociação até o resultado.
+
+`C#`　`ASP.NET Core`　`PostgreSQL`　`Docker`
+
+<details>
+<summary>Explorar o fluxo comercial e os testes</summary>
+
+Comece pelo [funil de vendas](https://github.com/Carmunra/CRM-V1#funcionalidades). Para experimentar o projeto, veja como [rodar localmente](https://github.com/Carmunra/CRM-V1#execução-local) e [executar os testes](https://github.com/Carmunra/CRM-V1#compilar-e-testar).
+
+</details>
+
+### [02　Talkê ↗](https://github.com/Carmunra/Talk--V1)
+
+**Como levar o aluno da assinatura até a sala de aula?**
+
+A plataforma de aulas de inglês conecta planos mensais pelo Asaas a aulas com links individuais do Google Meet.
+
+`TypeScript`　`React`　`Express`　`Firebase Admin`
+
+<details>
+<summary>Explorar as integrações e a preparação para o lançamento</summary>
+
+O [guia do projeto](https://github.com/Carmunra/Talk--V1#readme) apresenta os serviços integrados. O [plano de lançamento](https://github.com/Carmunra/Talk--V1/blob/HEAD/docs/PREPARACAO_LANCAMENTO_2026_11_11.md) detalha o que ainda precisa ser validado antes da abertura.
+
+</details>
+
+## Laboratório　/　Python + biologia
+
+Meu próximo projeto de estudo é comparar sequências de DNA com Python. Um bom ponto de partida é calcular o **teor de GC**, a porcentagem de posições ocupadas pelas bases G ou C.
+
+**Desafio rápido**　Qual destas sequências tem o maior teor de GC?
+
+<details>
+<summary> A　·　<code>ATGCAATT</code></summary>
+
+**25%** — 2 de 8 bases são G ou C. Tente outra sequência.
+
+</details>
+<details>
+<summary> B　·　<code>GCTACGGC</code></summary>
+
+**Acertou! 75%** — 6 de 8 bases são G ou C. Veja como conferir em Python.
+
+```python
+dna = "GCTACGGC"
+gc = (dna.count("G") + dna.count("C")) / len(dna)
+print(f"{gc:.0%}")
+```
+
+</details>
+<details>
+<summary> C　·　<code>AGCTAGCT</code></summary>
+
+**50%** — 4 de 8 bases são G ou C. Uma das outras sequências tem duas a mais.
+
+</details>
+
+---
+
+Tem um conjunto de dados biológicos abertos para sugerir ou quer conversar sobre automação comercial? [Me chame no LinkedIn ↗](https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/)
