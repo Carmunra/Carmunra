@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/Carmunra/Carmunra/main/assets/arcade.svg" width="100%" alt="Jonathan Dantas • Software, negócios e biotecnologia • São Paulo, Brasil">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://kriostech.com.br/">Krios Tech</a>
+  <a href="https://www.linkedin.com/in/dataengineerjonathan/"><b>LinkedIn</b></a>　·　<a href="https://github.com/Carmunra?tab=repositories">Repositórios</a>　·　<a href="https://kriostech.com.br/">Krios Tech</a>
 </p>
 
 **Sou Jonathan Dantas, fundador da [Krios Tech](https://kriostech.com.br/) e desenvolvedor em São Paulo.** Em vendas internacionais, aprendi o que acontece quando uma negociação muda de mãos e ninguém sabe qual proposta vale. Hoje construo sistemas para resolver problemas como esse e compartilho ferramentas para quem está aprendendo a programar.
@@ -159,4 +159,4 @@ Atualização semanal · [Como o painel é calculado](https://github.com/Carmunr
 
 Se você está começando, experimente a missão de DNA e me conte em qual passo ficou com dúvida. Esse retorno me ajuda a melhorar a explicação para a próxima pessoa.
 
-Tem um conjunto de dados biológicos abertos para sugerir ou quer conversar sobre automação comercial? [Me chame no LinkedIn ↗](https://www.linkedin.com/in/jonathan-dantas-3a9a9614b/)
+Tem um conjunto de dados biológicos abertos para sugerir ou quer conversar sobre automação comercial? [Me chame no LinkedIn ↗](https://www.linkedin.com/in/dataengineerjonathan/)
